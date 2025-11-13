@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+          --bg: #F6F7F9;
+          --wall: #E6E9EE;
+          --room: #FFFFFF;
+          --accent: #2C7A7B;
+          --muted: #98A0AA;
+          --glass: #F0F4F6;
+          --label: #233142;
+        }
+
+        svg { font-family: 'Inter', Arial, sans-serif; background: none; }
+
+        .floor-bg { fill: var(--bg); }
+        .wall { fill: var(--wall); stroke: #d9dfe8; stroke-width: 2; }
+        .room { fill: var(--room); stroke: #e1e6ee; stroke-width: 1.5; transition: fill 0.2s; }
+        .corridor { fill: var(--glass); opacity: 0.95; }
+        .label { fill: var(--label); font-size: 14px; font-weight: 600; pointer-events: none; }
+        .label-sub { fill: var(--muted); font-size: 12px; font-weight: 500; pointer-events: none; }
+        .room-accent { fill: var(--accent); opacity: 0.06; }
+        .door { fill: none; stroke: #bcd4d3; stroke-width: 6; stroke-linecap: round; }
+        .room-group { cursor: pointer; }
+        .room-group:hover .room { fill: #E8F4F4; }
+        
+        .controls {
+          position: fixed;
+          top: 20px;
+          right: 20px;
+          display: flex;
+          gap: 10px;
+          z-index: 100;
+        }
+        
+        .control-btn {
+          background: white;
+          border: 2px solid #E6E9EE;
+          padding: 10px 16px;
+          border-radius: 8px;
+          cursor: pointer;
+          font-size: 18px;
+          font-weight: 600;
+          color: #233142;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+          transition: all 0.2s;
+        }
+        
+        .control-btn:hover {
+          background: #F6F7F9;
+          border-color: #2C7A7B;
+        }
+        
+        .zoom-indicator {
+          position: fixed;
+          bottom: 20px;
+          left: 20px;
+          background: white;
+          border: 2px solid #E6E9EE;
+          padding: 10px 16px;
+          border-radius: 8px;
+          font-size: 14px;
+          font-weight: 600;
+          color: #233142;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+          z-index: 100;
+        }
+      
